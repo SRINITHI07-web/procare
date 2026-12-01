@@ -36,7 +36,7 @@ export default function About() {
           </div>
           <figure className="about__visual">
             <img
-              src="/images/about-worker.jpg"
+              src="images/about-worker.jpg"
               alt="Procare rope access technician performing facade maintenance in Melbourne"
               className="rounded-lg shadow-lg w-full h-[420px] object-cover"
               loading="lazy"

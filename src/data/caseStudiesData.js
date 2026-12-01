@@ -7,11 +7,11 @@ export const caseStudyCategories = [
 
 export const latestProjectImages = [
   {
-    image: "/images/case-card-southbank.jpg",
+    image: "images/case-card-southbank.jpg",
     alt: "Multi-storey residential building exterior",
   },
   {
-    image: "/images/case-card-docklands.jpg",
+    image: "images/case-card-docklands.jpg",
     alt: "High-rise residential building exterior",
   },
 ];
@@ -32,7 +32,7 @@ export const caseStudies = [
       "Procare delivered internal rectification works and reinstatement within the multi-residential strata building.",
     outcome:
       "Internal rectification and reinstatement works were delivered following the water ingress damage.",
-    image: "/images/case-study-internal-wall.jpg",
+    image: "images/case-study-internal-wall.jpg",
   },
   {
     slug: "emergency-fire-sprinkler-leak",
@@ -49,7 +49,7 @@ export const caseStudies = [
       "The response involved urgent isolation, drying of affected areas and reinstatement works.",
     outcome:
       "The leak response addressed isolation, drying and reinstatement following water ingress to the apartment.",
-    image: "/images/case-study-pipework.jpg",
+    image: "images/case-study-pipework.jpg",
   },
   {
     slug: "water-ingress-investigation-remediation",
@@ -66,7 +66,7 @@ export const caseStudies = [
       "Remediation works addressed the affected ceiling and linings following the water ingress from the upper-level bathroom.",
     outcome:
       "The affected laundry ceiling was included in remediation following the moisture penetration and associated mould-growth risk.",
-    image: "/images/case-study-ceiling-cavity.jpg",
+    image: "images/case-study-ceiling-cavity.jpg",
   },
   {
     slug: "roof-cleaning-vegetation-removal-cheltenham",
@@ -83,7 +83,7 @@ export const caseStudies = [
       "Procare delivered roof cleaning and vegetation removal works at the commercial property.",
     outcome:
       "The works addressed blocked gutters and the associated drainage risks.",
-    image: "/images/case-study-roof-works.jpg",
+    image: "images/case-study-roof-works.jpg",
   },
   {
     slug: "high-access-roof-leak-abbotsford",
@@ -100,6 +100,6 @@ export const caseStudies = [
       "Procare completed high-access roof leak investigation and rectification using rope-access systems.",
     outcome:
       "The roof leak investigation and rectification works were completed using the planned high-access approach.",
-    image: "/images/case-study-rope-access.jpg",
+    image: "images/case-study-rope-access.jpg",
   },
 ];

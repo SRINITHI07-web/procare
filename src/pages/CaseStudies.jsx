@@ -23,7 +23,7 @@ export default function CaseStudies() {
       <PageBanner
         title="Case Studies"
         breadcrumbs={[{ label: "Projects" }]}
-        image="/images/case-studies-rope-hero.jpg"
+        image="images/case-studies-rope-hero.jpg"
         fallback="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=2000&q=85"
       />
       <section className="portfolio-page section-pad">

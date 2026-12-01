@@ -27,7 +27,7 @@ export default function Navbar() {
       <div className="utility-bar">
         <div className="container utility-bar__inner">
           <Link className="brand" to="/" aria-label="Procare Maintenance Group home" onClick={closeMenu}>
-            <img className="brand__logo" src="/images/procare-logo.png" alt="" />
+            <img className="brand__logo" src="images/procare-logo.png" alt="" />
           </Link>
           <div className="utility-details">
             <div className="utility-detail">

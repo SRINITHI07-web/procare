@@ -18,7 +18,7 @@ export default function WhatWeDo() {
       <PageBanner
         title="What We Do"
         breadcrumbs={[{ label: "What We Do" }]}
-        image="/images/page-banner-what-we-do.jpg"
+        image="images/page-banner-what-we-do.jpg"
         fallback="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2000&q=85"
       />
       <section className="capabilities-page section-pad">

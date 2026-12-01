@@ -8,7 +8,7 @@ export default function WhoWeAre() {
       <PageBanner
         title="About Us"
         breadcrumbs={[{ label: "About Us" }]}
-        image="/images/about-lift-inspection.jpg"
+        image="images/about-lift-inspection.jpg"
       />
 
       <section className="about-story">
@@ -45,7 +45,7 @@ export default function WhoWeAre() {
           </div>
           <div className="about-story__image">
             <img
-              src="/images/about-rope-access-team.jpg"
+              src="images/about-rope-access-team.jpg"
               alt="Two rope-access technicians working on a glass high-rise facade"
               loading="lazy"
             />
@@ -57,7 +57,7 @@ export default function WhoWeAre() {
         <div className="container about-capability__grid">
           <div className="about-capability__image">
             <img
-              src="/images/about-waterproofing.jpg"
+              src="images/about-waterproofing.jpg"
               alt="Technician applying a waterproofing membrane to a rooftop surface"
               loading="lazy"
             />
@@ -97,7 +97,7 @@ export default function WhoWeAre() {
       <section className="about-cta">
         <img
           className="about-cta__image"
-          src="/images/about-site-inspection.jpg"
+          src="images/about-site-inspection.jpg"
           alt=""
           loading="lazy"
         />

@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="footer__main">
           <div className="footer__brand">
             <Link className="brand brand--footer" to="/" aria-label="Procare home">
-              <img className="brand__logo" src="/images/procare-logo.png" alt="" />
+              <img className="brand__logo" src="images/procare-logo.png" alt="" />
             </Link>
             <p>
               Procare Maintenance Group delivers reliable, compliant, and

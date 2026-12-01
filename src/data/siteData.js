@@ -51,7 +51,7 @@ export const services = [
     description:
       "Keep common areas, building fabric and day-to-day operations in dependable shape.",
     icon: "Wrench",
-    image: "/images/building-maintenance.jpg",
+    image: "images/building-maintenance.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1200&q=85",
     scope: [
@@ -68,7 +68,7 @@ export const services = [
     description:
       "Investigate building issues and coordinate practical, fit-for-purpose rectification works.",
     icon: "ShieldCheck",
-    image: "/images/waterproofing-works.jpg",
+    image: "images/waterproofing-works.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=85",
     scope: [
@@ -85,7 +85,7 @@ export const services = [
     description:
       "Planned external building works with careful attention to access, safety and coordination.",
     icon: "HardHat",
-    image: "/images/facade-remediation.jpg",
+    image: "images/facade-remediation.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85",
     scope: [
@@ -102,7 +102,7 @@ export const services = [
     description:
       "Resolve wet-area wear and water-related issues with a coordinated repair approach.",
     icon: "Droplets",
-    image: "/images/wet-area-upgrade.jpg",
+    image: "images/wet-area-upgrade.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=85",
     scope: [
@@ -119,7 +119,7 @@ export const services = [
     description:
       "Refresh and improve property assets with considered scopes and organised delivery.",
     icon: "ArrowUpRight",
-    image: "/images/melbourne-highrise.jpg",
+    image: "images/melbourne-highrise.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
     scope: [
@@ -136,7 +136,7 @@ export const services = [
     description:
       "Bring the right trades together through one coordinated point of contact.",
     icon: "Workflow",
-    image: "/images/exterior-maintenance-technician.jpg",
+    image: "images/exterior-maintenance-technician.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=85",
     scope: [
@@ -206,31 +206,31 @@ export const caseStudies = [
       ["Work package", "Balcony waterproofing & finishes"],
       ["Location", "Southbank, Melbourne"],
     ],
-    image: "/images/case-card-southbank.jpg",
+    image: "images/case-card-southbank.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1400&q=85",
-    bannerImage: "/images/case-detail-southbank.jpg",
+    bannerImage: "images/case-detail-southbank.jpg",
     bannerImageFallback:
       "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=2000&q=85",
-    featuredImage: "/images/featured-project-one.jpg",
+    featuredImage: "images/featured-project-one.jpg",
     featuredImageFallback:
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85",
-    challengeImage: "/images/challenge-southbank.jpg",
+    challengeImage: "images/challenge-southbank.jpg",
     challengeImageFallback:
       "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1200&q=85",
-    solutionImage: "/images/solution-southbank.jpg",
+    solutionImage: "images/solution-southbank.jpg",
     solutionImageFallback:
       "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85",
     gallery: [
       {
-        image: "/images/gallery-southbank-1.jpg",
+        image: "images/gallery-southbank-1.jpg",
         fallback:
           "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative building works on a concrete deck",
         caption: "Concrete deck works",
       },
       {
-        image: "/images/gallery-southbank-2.jpg",
+        image: "images/gallery-southbank-2.jpg",
         fallback:
           "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative maintenance technician at work",
@@ -260,31 +260,31 @@ export const caseStudies = [
       ["Work package", "Façade inspection & remedial works"],
       ["Access", "Specialist access planning"],
     ],
-    image: "/images/case-card-docklands.jpg",
+    image: "images/case-card-docklands.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1400&q=85",
-    bannerImage: "/images/case-detail-docklands.jpg",
+    bannerImage: "images/case-detail-docklands.jpg",
     bannerImageFallback:
       "https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=2000&q=85",
-    featuredImage: "/images/featured-project-two.jpg",
+    featuredImage: "images/featured-project-two.jpg",
     featuredImageFallback:
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85",
-    challengeImage: "/images/challenge-docklands.jpg",
+    challengeImage: "images/challenge-docklands.jpg",
     challengeImageFallback:
       "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=85",
-    solutionImage: "/images/solution-docklands.jpg",
+    solutionImage: "images/solution-docklands.jpg",
     solutionImageFallback:
       "https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=1200&q=85",
     gallery: [
       {
-        image: "/images/gallery-docklands-1.jpg",
+        image: "images/gallery-docklands-1.jpg",
         fallback:
           "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative high-rise façade",
         caption: "High-rise façade",
       },
       {
-        image: "/images/gallery-docklands-2.jpg",
+        image: "images/gallery-docklands-2.jpg",
         fallback:
           "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative exterior maintenance technician",
@@ -314,31 +314,31 @@ export const caseStudies = [
       ["Work package", "Wet-area finishes & upgrade"],
       ["Location", "Melbourne CBD"],
     ],
-    image: "/images/case-card-collins.jpg",
+    image: "images/case-card-collins.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1400&q=85",
-    bannerImage: "/images/case-detail-collins.jpg",
+    bannerImage: "images/case-detail-collins.jpg",
     bannerImageFallback:
       "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=2000&q=85",
-    featuredImage: "/images/featured-project-three.jpg",
+    featuredImage: "images/featured-project-three.jpg",
     featuredImageFallback:
       "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
-    challengeImage: "/images/challenge-collins.jpg",
+    challengeImage: "images/challenge-collins.jpg",
     challengeImageFallback:
       "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?auto=format&fit=crop&w=1200&q=85",
-    solutionImage: "/images/solution-collins.jpg",
+    solutionImage: "images/solution-collins.jpg",
     solutionImageFallback:
       "https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?auto=format&fit=crop&w=1200&q=85",
     gallery: [
       {
-        image: "/images/gallery-collins-1.jpg",
+        image: "images/gallery-collins-1.jpg",
         fallback:
           "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative updated wet-area interior",
         caption: "Wet-area finishes",
       },
       {
-        image: "/images/gallery-collins-2.jpg",
+        image: "images/gallery-collins-2.jpg",
         fallback:
           "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative maintenance crew on an active site",
@@ -368,28 +368,28 @@ export const caseStudies = [
       ["Work package", "Leak investigation & rectification"],
       ["Location", "St Kilda, Melbourne"],
     ],
-    image: "/images/case-card-st-kilda.jpg",
+    image: "images/case-card-st-kilda.jpg",
     imageFallback:
       "https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=1400&q=85",
-    bannerImage: "/images/case-detail-st-kilda.jpg",
+    bannerImage: "images/case-detail-st-kilda.jpg",
     bannerImageFallback:
       "https://images.unsplash.com/photo-1533158326339-7f3cf2404354?auto=format&fit=crop&w=2000&q=85",
-    challengeImage: "/images/challenge-st-kilda.jpg",
+    challengeImage: "images/challenge-st-kilda.jpg",
     challengeImageFallback:
       "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=1200&q=85",
-    solutionImage: "/images/solution-st-kilda.jpg",
+    solutionImage: "images/solution-st-kilda.jpg",
     solutionImageFallback:
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85",
     gallery: [
       {
-        image: "/images/gallery-st-kilda-1.jpg",
+        image: "images/gallery-st-kilda-1.jpg",
         fallback:
           "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative concrete repair and waterproofing work",
         caption: "Concrete and waterproofing works",
       },
       {
-        image: "/images/gallery-st-kilda-2.jpg",
+        image: "images/gallery-st-kilda-2.jpg",
         fallback:
           "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=85",
         alt: "Illustrative crew coordinating building works",

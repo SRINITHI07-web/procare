@@ -10,7 +10,7 @@ export default function OurApproach() {
       <PageBanner
         title="Our Approach"
         breadcrumbs={[{ label: "Our Approach" }]}
-        image="/images/page-banner-approach.jpg"
+        image="images/page-banner-approach.jpg"
         fallback="https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=2000&q=85"
       />
       <section className="approach-intro section-pad">
