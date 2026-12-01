@@ -81,7 +81,7 @@ export const services = [
   {
     id: "high-rise-facade",
     number: "03",
-    title: "High-rise & façade",
+    title: "High-rise & facade",
     description:
       "Planned external building works with careful attention to access, safety and coordination.",
     icon: "HardHat",
@@ -89,7 +89,7 @@ export const services = [
     imageFallback:
       "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85",
     scope: [
-      "Façade and external-envelope maintenance",
+      "Facade and external-envelope maintenance",
       "High-rise repair and remediation coordination",
       "Access planning and stakeholder communication",
       "Works scheduled around occupied properties",
@@ -178,7 +178,7 @@ export const deliverySteps = [
 export const caseStudyCategories = [
   "All",
   "Waterproofing & Leaks",
-  "High-Rise & Façade",
+  "High-Rise & Facade",
   "Strata Maintenance",
   "Wet Area Upgrades",
 ];
@@ -240,24 +240,24 @@ export const caseStudies = [
   },
   {
     slug: "docklands-facade-remedial-rope-access",
-    title: "Docklands Façade Remedial & Rope Access",
-    category: "High-Rise & Façade",
+    title: "Docklands Facade Remedial & Rope Access",
+    category: "High-Rise & Facade",
     clientType: "Commercial property manager",
     location: "Docklands, Melbourne",
     summary:
-      "Targeted façade inspections and remedial works planned around an active commercial building.",
+      "Targeted facade inspections and remedial works planned around an active commercial building.",
     challenge:
       "The property team needed to investigate visible external deterioration at height without disrupting building operations or overlooking safe access planning.",
     investigation:
-      "Reported façade areas were reviewed to establish priorities and access requirements. A work plan set out the inspection and repair sequence, site controls and communication with building management.",
+      "Reported facade areas were reviewed to establish priorities and access requirements. A work plan set out the inspection and repair sequence, site controls and communication with building management.",
     execution:
       "Specialist access and trade activities were coordinated to the agreed programme. The team maintained communication with the site contact and recorded progress across the nominated elevations.",
     outcome:
-      "The priority façade items were addressed within the agreed scope and the property manager received a clear summary of completed works and follow-up recommendations.",
+      "The priority facade items were addressed within the agreed scope and the property manager received a clear summary of completed works and follow-up recommendations.",
     buildingSpecs: [
       ["Property type", "Commercial high-rise (illustrative)"],
       ["Site context", "Active commercial building"],
-      ["Work package", "Façade inspection & remedial works"],
+      ["Work package", "Facade inspection & remedial works"],
       ["Access", "Specialist access planning"],
     ],
     image: "images/case-card-docklands.jpg",
@@ -280,8 +280,8 @@ export const caseStudies = [
         image: "images/gallery-docklands-1.jpg",
         fallback:
           "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1200&q=85",
-        alt: "Illustrative high-rise façade",
-        caption: "High-rise façade",
+        alt: "Illustrative high-rise facade",
+        caption: "High-rise facade",
       },
       {
         image: "images/gallery-docklands-2.jpg",
