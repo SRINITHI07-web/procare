@@ -30,13 +30,19 @@ export default function Navbar() {
             <img className="brand__logo" src="images/procare-logo.png" alt="" />
           </Link>
           <div className="utility-details">
-            <div className="utility-detail">
+            <a
+              className="utility-detail"
+              href={company.mapDirectionsUrl}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="View our Melbourne office in Google Maps"
+            >
               <MapPin size={17} aria-hidden="true" />
               <span>
                 <strong>Melbourne, Victoria</strong>
                 <small>{company.address[0]}</small>
               </span>
-            </div>
+            </a>
             <a className="utility-detail" href={`tel:${company.phoneLink}`}>
               <Phone size={17} aria-hidden="true" />
               <span>
