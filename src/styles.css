@@ -2759,17 +2759,6 @@ p {
 }
 
 @media (max-width: 680px) {
-  .utility-bar {
-    color: #d4dbe6;
-    background: var(--navy);
-    border-bottom: 0;
-  }
-
-  .utility-bar .brand__logo {
-    filter: brightness(0) invert(1);
-    background: transparent;
-  }
-
   .utility-bar__inner {
     min-height: 70px;
     gap: 8px;
